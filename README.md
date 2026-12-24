@@ -25,11 +25,9 @@
   <img src="https://img.shields.io/badge/Python-1A0B2E?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-1A0B2E?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-1A0B2E?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-1A0B2E?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
   <img src="https://img.shields.io/badge/HTML5-1A0B2E?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1A0B2E?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
   <br/>
-  <img src="https://img.shields.io/badge/Docker-1A0B2E?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Telegram-1A0B2E?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" />
   <img src="https://img.shields.io/badge/Discord-1A0B2E?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" />
   <img src="https://img.shields.io/badge/Vibe%20Coding-1A0B2E?style=for-the-badge&logo=githubcopilot&logoColor=FFFFFF" alt="Vibe Coding" />
