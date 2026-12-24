@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Whisky231 — Vibe Coder</title>
+  <desc id="desc">Неоновый баннер в стиле вайс-сити: полосатое солнце, пальмы, сетка и надпись Whisky231</desc>
+
+  <style>
+    .tw  { animation: twinkle 4s ease-in-out infinite; }
+    .tw2 { animation: twinkle 5.5s ease-in-out -1.8s infinite; }
+    .tw3 { animation: twinkle 3.2s ease-in-out -0.9s infinite; }
+    .pulse { animation: pulse 5.5s ease-in-out infinite; }
+    .scan { animation: scan 8s linear infinite; }
+    .flicker { animation: flicker 7s linear infinite; }
+    .grid { animation: gridPulse 6s ease-in-out infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    @keyframes scan { 0% { transform: translateY(0); } 100% { transform: translateY(344px); } }
+    @keyframes flicker { 0%, 86%, 94%, 100% { opacity: 1; } 88% { opacity: 0.4; } 91% { opacity: 0.8; } }
+    @keyframes gridPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 0.85; } }
+  </style>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05030E"/>
+      <stop offset="0.45" stop-color="#140724"/>
+      <stop offset="0.8" stop-color="#33105C"/>
+      <stop offset="1" stop-color="#4A1570"/>
+    </linearGradient>
+
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FF2BD6" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#FF2BD6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF2BD6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="0.28" stop-color="#FF9E2C"/>
+      <stop offset="0.55" stop-color="#FF2BD6"/>
+      <stop offset="0.82" stop-color="#C026D3"/>
+      <stop offset="1" stop-color="#7B2FF7"/>
+    </linearGradient>
+
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#200A3C"/>
+      <stop offset="1" stop-color="#090414"/>
+    </linearGradient>
+
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#00F0FF" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#FF7AD9" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#00F0FF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#FFE3FA"/>
+      <stop offset="1" stop-color="#FF8AE2"/>
+    </linearGradient>
+
+    <filter id="titleGlow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="skyClip">
+      <rect x="0" y="0" width="1200" height="248"/>
+    </clipPath>
+
+    <clipPath id="sunClip">
+      <rect x="450" y="60" width="300" height="188"/>
+    </clipPath>
+
+    <clipPath id="floorClip">
+      <rect x="0" y="249" width="1200" height="91"/>
+    </clipPath>
+
+    <mask id="sunStripes" maskUnits="userSpaceOnUse" x="450" y="60" width="300" height="200">
+      <rect x="450" y="60" width="300" height="188" fill="#FFFFFF"/>
+      <g fill="#000000">
+        <rect x="450" y="183" width="300" height="3"/>
+        <rect x="450" y="192" width="300" height="4"/>
+        <rect x="450" y="202" width="300" height="5"/>
+        <rect x="450" y="213" width="300" height="6"/>
+        <rect x="450" y="225" width="300" height="8"/>
+        <rect x="450" y="238" width="300" height="9"/>
+      </g>
+    </mask>
+
+    <pattern id="wins" width="28" height="42" patternUnits="userSpaceOnUse">
+      <rect x="4" y="6" width="4" height="6" fill="#00F0FF" opacity="0.55"/>
+      <rect x="18" y="20" width="4" height="6" fill="#FF2BD6" opacity="0.5"/>
+      <rect x="4" y="34" width="4" height="6" fill="#FFD319" opacity="0.32"/>
+    </pattern>
+
+    <g id="buildings">
+      <rect x="0" y="196" width="44" height="52"/>
+      <rect x="46" y="168" width="34" height="80"/>
+      <rect x="61" y="142" width="3" height="26"/>
+      <rect x="84" y="188" width="56" height="60"/>
+      <rect x="144" y="150" width="30" height="98"/>
+      <rect x="150" y="138" width="18" height="12"/>
+      <rect x="178" y="176" width="52" height="72"/>
+      <rect x="234" y="132" width="38" height="116"/>
+      <rect x="251" y="108" width="3" height="24"/>
+      <rect x="276" y="170" width="44" height="78"/>
+      <rect x="324" y="192" width="40" height="56"/>
+      <rect x="368" y="158" width="36" height="90"/>
+      <rect x="408" y="180" width="60" height="68"/>
+    </g>
+
+    <g id="city">
+      <use xlink:href="#buildings" fill="#090414"/>
+      <use xlink:href="#buildings" fill="url(#wins)"/>
+      <circle cx="62.5" cy="140" r="2.2" fill="#FF2BD6"/>
+      <circle cx="252.5" cy="106" r="2.2" fill="#00F0FF"/>
+    </g>
+
+    <g id="palm" fill="#070310">
+      <path d="M92 340 C108 292 128 222 145 162 L159 164 C144 224 132 294 126 340 Z"/>
+      <path d="M152 164 C112 148 66 158 30 190 C74 176 116 172 152 172 Z"/>
+      <path d="M152 164 C110 134 66 132 24 150 C70 148 116 156 152 170 Z"/>
+      <path d="M152 164 C114 114 72 92 22 94 C74 104 120 132 152 168 Z"/>
+      <path d="M152 164 C134 104 106 62 64 38 C104 66 136 108 152 162 Z"/>
+      <path d="M152 164 C150 104 158 58 178 22 C172 70 164 112 158 162 Z"/>
+      <path d="M152 164 C178 104 212 68 256 52 C216 82 186 118 160 164 Z"/>
+      <path d="M152 164 C198 116 246 108 294 122 C244 124 196 140 158 168 Z"/>
+      <path d="M152 164 C202 140 250 146 292 174 C246 164 198 164 158 172 Z"/>
+      <path d="M152 164 C194 162 234 182 258 212 C224 190 190 176 156 174 Z"/>
+      <path d="M152 164 C128 174 100 198 84 226 C112 204 136 184 156 172 Z"/>
+      <circle cx="146" cy="166" r="5"/>
+      <circle cx="160" cy="167" r="5"/>
+    </g>
+  </defs>
+
+  <!-- Небо -->
+  <rect x="0" y="0" width="1200" height="340" fill="url(#sky)"/>
+
+  <!-- Звёзды -->
+  <g clip-path="url(#skyClip)">
+    <g fill="#E0D7FF">
+      <circle class="tw"  cx="60"  cy="30"  r="1.2"/>
+      <circle class="tw2" cx="140" cy="70"  r="1"/>
+      <circle class="tw3" cx="230" cy="28"  r="1.4"/>
+      <circle class="tw"  cx="310" cy="90"  r="1"/>
+      <circle class="tw2" cx="360" cy="40"  r="1.1"/>
+      <circle class="tw3" cx="420" cy="74"  r="0.9"/>
+      <circle class="tw"  cx="470" cy="26"  r="1.3"/>
+      <circle class="tw2" cx="520" cy="64"  r="1"/>
+      <circle class="tw3" cx="560" cy="22"  r="0.8"/>
+      <circle class="tw"  cx="640" cy="38"  r="1.1"/>
+      <circle class="tw2" cx="690" cy="70"  r="1"/>
+      <circle class="tw3" cx="750" cy="30"  r="1.3"/>
+      <circle class="tw"  cx="800" cy="84"  r="0.9"/>
+      <circle class="tw2" cx="860" cy="44"  r="1.2"/>
+      <circle class="tw3" cx="925" cy="72"  r="1"/>
+      <circle class="tw"  cx="980" cy="24"  r="1.4"/>
+      <circle class="tw2" cx="1040" cy="58" r="1"/>
+      <circle class="tw3" cx="1090" cy="34" r="1.2"/>
+      <circle class="tw"  cx="1140" cy="82" r="1"/>
+      <circle class="tw2" cx="1170" cy="44" r="1.1"/>
+      <circle class="tw3" cx="286" cy="116" r="0.8"/>
+      <circle class="tw"  cx="510" cy="108" r="0.9"/>
+      <circle class="tw2" cx="890" cy="112" r="0.8"/>
+      <circle class="tw3" cx="660" cy="110" r="0.8"/>
+      <circle class="tw"  cx="170" cy="120" r="0.9"/>
+      <circle class="tw2" cx="1035" cy="128" r="0.9"/>
+    </g>
+    <g fill="#00F0FF">
+      <circle class="tw3" cx="110" cy="46"  r="1.1"/>
+      <circle class="tw"  cx="396" cy="112" r="1"/>
+      <circle class="tw2" cx="606" cy="76"  r="1"/>
+      <circle class="tw3" cx="812" cy="52"  r="1.1"/>
+      <circle class="tw"  cx="1112" cy="104" r="1"/>
+      <circle class="tw2" cx="960" cy="96" r="0.9"/>
+    </g>
+    <g fill="#FF7AD9">
+      <circle class="tw2" cx="192" cy="86"  r="1.1"/>
+      <circle class="tw3" cx="446" cy="52"  r="1"/>
+      <circle class="tw"  cx="706" cy="96"  r="1"/>
+      <circle class="tw2" cx="840" cy="112" r="1"/>
+      <circle class="tw3" cx="1160" cy="64" r="1.1"/>
+    </g>
+  </g>
+
+  <!-- Солнце -->
+  <g clip-path="url(#skyClip)">
+    <circle class="pulse" cx="600" cy="210" r="190" fill="url(#sunGlow)"/>
+    <g clip-path="url(#sunClip)">
+      <circle cx="600" cy="210" r="125" fill="url(#sunGrad)" mask="url(#sunStripes)"/>
+    </g>
+  </g>
+
+  <!-- Верхняя подпись -->
+  <text x="600" y="46" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="15" font-weight="700" letter-spacing="7" fill="#00F0FF" opacity="0.9">// VIBE CODER //</text>
+
+  <!-- Город -->
+  <use xlink:href="#city"/>
+  <use xlink:href="#city" transform="translate(1200 0) scale(-1 1)"/>
+
+  <!-- Линия горизонта -->
+  <rect x="0" y="247" width="1200" height="2" fill="url(#horizon)"/>
+
+  <!-- Пол и неоновая сетка -->
+  <rect x="0" y="249" width="1200" height="91" fill="url(#floor)"/>
+  <ellipse cx="600" cy="262" rx="280" ry="26" fill="url(#sunGlow)" opacity="0.45"/>
+  <g clip-path="url(#floorClip)" class="grid" fill="none" stroke="#FF2BD6" stroke-width="1.1" filter="url(#softGlow)">
+    <g opacity="0.7">
+      <line x1="0" y1="253" x2="1200" y2="253"/>
+      <line x1="0" y1="259" x2="1200" y2="259"/>
+      <line x1="0" y1="267" x2="1200" y2="267"/>
+      <line x1="0" y1="278" x2="1200" y2="278"/>
+      <line x1="0" y1="292" x2="1200" y2="292"/>
+      <line x1="0" y1="310" x2="1200" y2="310"/>
+      <line x1="0" y1="332" x2="1200" y2="332"/>
+    </g>
+    <g opacity="0.55">
+      <line x1="600" y1="248" x2="-100" y2="340"/>
+      <line x1="600" y1="248" x2="0" y2="340"/>
+      <line x1="600" y1="248" x2="100" y2="340"/>
+      <line x1="600" y1="248" x2="200" y2="340"/>
+      <line x1="600" y1="248" x2="300" y2="340"/>
+      <line x1="600" y1="248" x2="400" y2="340"/>
+      <line x1="600" y1="248" x2="500" y2="340"/>
+      <line x1="600" y1="248" x2="600" y2="340"/>
+      <line x1="600" y1="248" x2="700" y2="340"/>
+      <line x1="600" y1="248" x2="800" y2="340"/>
+      <line x1="600" y1="248" x2="900" y2="340"/>
+      <line x1="600" y1="248" x2="1000" y2="340"/>
+      <line x1="600" y1="248" x2="1100" y2="340"/>
+      <line x1="600" y1="248" x2="1200" y2="340"/>
+      <line x1="600" y1="248" x2="1300" y2="340"/>
+    </g>
+  </g>
+
+  <!-- Пальмы -->
+  <use xlink:href="#palm"/>
+  <use xlink:href="#palm" transform="translate(1200 0) scale(-1 1)"/>
+
+  <!-- Заголовок -->
+  <g font-family="Impact, 'Arial Black', 'Segoe UI', sans-serif" font-weight="900" font-size="94" letter-spacing="4" text-anchor="middle">
+    <text class="flicker" x="600" y="214" textLength="640" lengthAdjust="spacingAndGlyphs" fill="#FF2BD6" filter="url(#titleGlow)">WHISKY231</text>
+    <text x="605" y="219" textLength="640" lengthAdjust="spacingAndGlyphs" fill="#00F0FF" opacity="0.7">WHISKY231</text>
+    <text x="600" y="214" textLength="640" lengthAdjust="spacingAndGlyphs" fill="url(#titleGrad)" stroke="#180826" stroke-width="2" paint-order="stroke">WHISKY231</text>
+  </g>
+
+  <!-- Нижняя плашка -->
+  <rect x="410" y="300" width="380" height="26" rx="13" fill="#0D0B1A" opacity="0.85" stroke="#7B2FF7" stroke-opacity="0.8"/>
+  <text x="600" y="318" text-anchor="middle" font-family="'Segoe UI', 'Trebuchet MS', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4" fill="#E0D7FF">БОТЫ • ВЕБ • АВТОМАТИЗАЦИЯ</text>
+
+  <!-- CRT-сканер -->
+  <rect class="scan" x="0" y="-6" width="1200" height="2" fill="#00F0FF" opacity="0.16"/>
+</svg>
