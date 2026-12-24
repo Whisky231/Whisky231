@@ -16,7 +16,7 @@
   🤖 <b>Боты</b> — Telegram, Discord и всё, что можно автоматизировать<br/>
   🌐 <b>Веб-приложения</b> — интерфейсы, API и деплой без лишней боли<br/>
   ⚙️ <b>Автоматизация</b> — парсеры, интеграции и скрипты, которые работают за меня<br/>
-  ✨ <b>Вайбкоддинг</b> — AI-инструменты, вкус и скорость
+  ✨ <b>Вайбкодинг</b> — AI-инструменты, вкус и скорость
 </p>
 
 <h2 align="center">⚡ Стек</h2>
@@ -26,13 +26,10 @@
   <img src="https://img.shields.io/badge/JavaScript-1A0B2E?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-1A0B2E?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Node.js-1A0B2E?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-1A0B2E?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/HTML5-1A0B2E?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1A0B2E?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
   <br/>
   <img src="https://img.shields.io/badge/Docker-1A0B2E?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-1A0B2E?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-1A0B2E?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/Telegram-1A0B2E?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" />
   <img src="https://img.shields.io/badge/Discord-1A0B2E?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" />
   <img src="https://img.shields.io/badge/Vibe%20Coding-1A0B2E?style=for-the-badge&logo=githubcopilot&logoColor=FFFFFF" alt="Vibe Coding" />
@@ -48,13 +45,3 @@
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=Whisky231&locale=ru&background=0D0B1A&border=7B2FF7&border_radius=16&ring=FF2BD6&fire=FFD319&currStreakNum=E0D7FF&sideNums=E0D7FF&currStreakLabel=00F0FF&sideLabels=00F0FF&dates=9A8ABF" alt="Серия коммитов" />
 </p>
-
-<h2 align="center">🐍 Змейка</h2>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Whisky231/Whisky231/output/github-contribution-grid-snake-dark.svg" alt="Змейка собирает коммиты" />
-</p>
-
-<div align="center">
-  <sub>🌴 <code>Whisky231</code> · вайб-режим включён</sub>
-</div>
